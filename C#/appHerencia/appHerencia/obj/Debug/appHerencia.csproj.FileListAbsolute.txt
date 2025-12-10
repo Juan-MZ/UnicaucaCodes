@@ -1,0 +1,7 @@
+C:\Users\ingesis\Desktop\appHerencia\appHerencia\bin\Debug\appHerencia.exe.config
+C:\Users\ingesis\Desktop\appHerencia\appHerencia\bin\Debug\appHerencia.exe
+C:\Users\ingesis\Desktop\appHerencia\appHerencia\bin\Debug\appHerencia.pdb
+C:\Users\ingesis\Desktop\appHerencia\appHerencia\obj\Debug\appHerencia.csprojAssemblyReference.cache
+C:\Users\ingesis\Desktop\appHerencia\appHerencia\obj\Debug\appHerencia.csproj.CoreCompileInputs.cache
+C:\Users\ingesis\Desktop\appHerencia\appHerencia\obj\Debug\appHerencia.exe
+C:\Users\ingesis\Desktop\appHerencia\appHerencia\obj\Debug\appHerencia.pdb

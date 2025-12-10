@@ -1,0 +1,16 @@
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppTaller1\ClassLibrary1\bin\Debug\LibAlcancia.dll
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppTaller1\ClassLibrary1\bin\Debug\LibAlcancia.pdb
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppTaller1\ClassLibrary1\bin\Debug\LibServicios.dll
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppTaller1\ClassLibrary1\bin\Debug\LibServicios.pdb
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppTaller1\ClassLibrary1\obj\Debug\LibAlcancia.csprojResolveAssemblyReference.cache
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppTaller1\ClassLibrary1\obj\Debug\LibAlcancia.dll
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppTaller1\ClassLibrary1\obj\Debug\LibAlcancia.pdb
+C:\Users\ingesis\Desktop\Projects\AppTaller1\ClassLibrary1\bin\Debug\LibAlcancia.dll
+C:\Users\ingesis\Desktop\Projects\AppTaller1\ClassLibrary1\bin\Debug\LibAlcancia.pdb
+C:\Users\ingesis\Desktop\Projects\AppTaller1\ClassLibrary1\bin\Debug\LibServicios.dll
+C:\Users\ingesis\Desktop\Projects\AppTaller1\ClassLibrary1\bin\Debug\LibServicios.pdb
+C:\Users\ingesis\Desktop\Projects\AppTaller1\ClassLibrary1\obj\Debug\LibAlcancia.csprojAssemblyReference.cache
+C:\Users\ingesis\Desktop\Projects\AppTaller1\ClassLibrary1\obj\Debug\LibAlcancia.csproj.CoreCompileInputs.cache
+C:\Users\ingesis\Desktop\Projects\AppTaller1\ClassLibrary1\obj\Debug\LibAlcancia.csproj.CopyComplete
+C:\Users\ingesis\Desktop\Projects\AppTaller1\ClassLibrary1\obj\Debug\LibAlcancia.dll
+C:\Users\ingesis\Desktop\Projects\AppTaller1\ClassLibrary1\obj\Debug\LibAlcancia.pdb

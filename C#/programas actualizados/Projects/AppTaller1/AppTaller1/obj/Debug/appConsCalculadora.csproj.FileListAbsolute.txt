@@ -1,0 +1,28 @@
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppTaller1\AppTaller1\obj\Debug\appConsCalculadora.csprojResolveAssemblyReference.cache
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppTaller1\AppTaller1\bin\Debug\LibServicios.dll
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppTaller1\AppTaller1\bin\Debug\LibServicios.pdb
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppTaller1\AppTaller1\bin\Debug\appCalculadora.presentacion.consola.exe.config
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppTaller1\AppTaller1\bin\Debug\appCalculadora.presentacion.consola.exe
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppTaller1\AppTaller1\bin\Debug\appCalculadora.presentacion.consola.pdb
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppTaller1\AppTaller1\obj\Debug\appCalculadora.presentacion.consola.exe
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppTaller1\AppTaller1\obj\Debug\appCalculadora.presentacion.consola.pdb
+C:\Users\ingesis\Desktop\Projects\AppTaller1\AppTaller1\bin\Debug\appCalculadora.presentacion.consola.exe.config
+C:\Users\ingesis\Desktop\Projects\AppTaller1\AppTaller1\bin\Debug\appCalculadora.presentacion.consola.exe
+C:\Users\ingesis\Desktop\Projects\AppTaller1\AppTaller1\bin\Debug\appCalculadora.presentacion.consola.pdb
+C:\Users\ingesis\Desktop\Projects\AppTaller1\AppTaller1\bin\Debug\LibServicios.dll
+C:\Users\ingesis\Desktop\Projects\AppTaller1\AppTaller1\bin\Debug\LibServicios.pdb
+C:\Users\ingesis\Desktop\Projects\AppTaller1\AppTaller1\obj\Debug\appConsCalculadora.csprojAssemblyReference.cache
+C:\Users\ingesis\Desktop\Projects\AppTaller1\AppTaller1\obj\Debug\appConsCalculadora.csproj.CoreCompileInputs.cache
+C:\Users\ingesis\Desktop\Projects\AppTaller1\AppTaller1\obj\Debug\appConsCalculadora.csproj.CopyComplete
+C:\Users\ingesis\Desktop\Projects\AppTaller1\AppTaller1\obj\Debug\appCalculadora.presentacion.consola.exe
+C:\Users\ingesis\Desktop\Projects\AppTaller1\AppTaller1\obj\Debug\appCalculadora.presentacion.consola.pdb
+C:\Users\ingesis\Desktop\programas actualizados\Projects\AppTaller1\AppTaller1\obj\Debug\appConsCalculadora.csprojAssemblyReference.cache
+C:\Users\ingesis\Desktop\programas actualizados\Projects\AppTaller1\AppTaller1\obj\Debug\appConsCalculadora.csproj.CoreCompileInputs.cache
+C:\Users\ingesis\Desktop\programas actualizados\Projects\AppTaller1\AppTaller1\obj\Debug\appCalculadora.presentacion.consola.exe
+C:\Users\ingesis\Desktop\programas actualizados\Projects\AppTaller1\AppTaller1\obj\Debug\appCalculadora.presentacion.consola.pdb
+C:\Users\ingesis\Desktop\programas actualizados\Projects\AppTaller1\AppTaller1\bin\Debug\appCalculadora.presentacion.consola.exe.config
+C:\Users\ingesis\Desktop\programas actualizados\Projects\AppTaller1\AppTaller1\bin\Debug\appCalculadora.presentacion.consola.exe
+C:\Users\ingesis\Desktop\programas actualizados\Projects\AppTaller1\AppTaller1\bin\Debug\appCalculadora.presentacion.consola.pdb
+C:\Users\ingesis\Desktop\programas actualizados\Projects\AppTaller1\AppTaller1\bin\Debug\LibServicios.dll
+C:\Users\ingesis\Desktop\programas actualizados\Projects\AppTaller1\AppTaller1\bin\Debug\LibServicios.pdb
+C:\Users\ingesis\Desktop\programas actualizados\Projects\AppTaller1\AppTaller1\obj\Debug\appConsCalculadora.csproj.CopyComplete

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>MOKEPON!</title>
+    <script src="js/mokepon.js"></script>
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+
+
+<body>
+
+    <h1 class="titulo">MOKEPON! 🔥💧🧊</h1>
+
+    <section id="seleccionar-mascota">
+
+        <h2 class="subtitulo">Elige a tu mascota: </h2>
+
+        <div class="tarjetas">
+            <input type="radio" name="mascota" id="hipodoge" />
+            <label class="tarjeta-mokepon" for="hipodoge">
+                <p>Hipodoge</p>
+                <img src="./styles/resources/hipodoge.png">
+            </label>
+
+            <input type="radio" name="mascota" id="capipepo" />
+            <label class="tarjeta-mokepon" for="capipepo">
+                <p>Capipepo</p>
+                <img src="./styles/resources/capipepo.webp">
+            </label>
+
+            <input type="radio" name="mascota" id="ratigueya" />
+            <label class="tarjeta-mokepon" for="ratigueya">
+                <p>Ratigueya</p>
+                <img src="./styles/resources/ratigueya.png">
+            </label>
+
+            <input type="radio" name="mascota" id="langostelvis" />
+            <label class="tarjeta-mokepon" for="langostelvis">
+                <p>Langostelvis</p>
+                <img src="./styles/resources/langostelvis.jpg">
+            </label>
+
+            <input type="radio" name="mascota" id="tucapalma" />
+            <label class="tarjeta-mokepon" for="tucapalma">
+                <p>Tucapalma</p>
+                <img src="./styles/resources/tucapalma.jpg">
+            </label>
+
+            <input type="radio" name="mascota" id="pydos" />
+            <label class="tarjeta-mokepon" for="pydos">
+                <p>Pydos</p>
+                <img src="./styles/resources/pydos.jpg">
+            </label>
+        </div>
+
+        <button id="boton-mascota">Seleccionar</button>
+    </section>
+
+    <section id="seleccionar-ataque">
+        <h2>Elige a tu ataque: </h2>
+
+        <div>
+            <button id="boton-fuego" class="boton-ataque">Fuego 🔥</button>
+            <button id="boton-agua" class="boton-ataque">Agua 💧</button>
+            <button id="boton-hielo" class="boton-ataque">Hielo 🧊</button>
+        </div>
+
+        <div>
+
+            <div id="resultado"></div>
+            <div id="ataques-jugador"></div>
+            <div id="ataques-enemigo"></div>
+
+            <section id="reiniciar">
+                <button id="boton-reiniciar">Reiniciar</button>
+            </section>
+        </div>
+
+        <div>
+            <p>Tu mascota <span id="mascota-jugador"></span> tiene <span id="vidas-jugador">3</span> vidas</p>
+            <p>La mascota del enemigo <span id="mascota-enemigo"></span> tiene <span id="vidas-enemigo">3</span>
+                vidas</p>
+        </div>
+
+
+
+    </section>
+
+
+</body>
+
+</html>

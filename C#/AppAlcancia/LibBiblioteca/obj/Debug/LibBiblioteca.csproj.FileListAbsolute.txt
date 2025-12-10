@@ -1,0 +1,5 @@
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\libBiblioteca\LibBiblioteca\obj\Debug\LibBiblioteca.csprojResolveAssemblyReference.cache
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\libBiblioteca\LibBiblioteca\bin\Debug\LibBiblioteca.dll
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\libBiblioteca\LibBiblioteca\bin\Debug\LibBiblioteca.pdb
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\libBiblioteca\LibBiblioteca\obj\Debug\LibBiblioteca.dll
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\libBiblioteca\LibBiblioteca\obj\Debug\LibBiblioteca.pdb

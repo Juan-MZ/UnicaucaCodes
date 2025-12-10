@@ -1,0 +1,49 @@
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppAlcancia\LibAlcancia\bin\Debug\LibAlcancia.dll
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppAlcancia\LibAlcancia\bin\Debug\LibAlcancia.pdb
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppAlcancia\LibAlcancia\bin\Debug\LibServicios.dll
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppAlcancia\LibAlcancia\bin\Debug\LibServicios.pdb
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppAlcancia\LibAlcancia\obj\Debug\LibAlcancia.csprojResolveAssemblyReference.cache
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppAlcancia\LibAlcancia\obj\Debug\LibAlcancia.dll
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppAlcancia\LibAlcancia\obj\Debug\LibAlcancia.pdb
+E:\Proyecto POO\AppAlcancia\LibAlcancia\obj\Debug\LibAlcancia.csprojAssemblyReference.cache
+E:\Proyecto POO\AppAlcancia\LibAlcancia\obj\Debug\LibAlcancia.dll
+E:\Proyecto POO\AppAlcancia\LibAlcancia\obj\Debug\LibAlcancia.pdb
+E:\Proyecto POO\AppAlcancia\LibAlcancia\bin\Debug\LibAlcancia.dll
+E:\Proyecto POO\AppAlcancia\LibAlcancia\bin\Debug\LibAlcancia.pdb
+E:\Proyecto POO\AppAlcancia\LibAlcancia\bin\Debug\LibServicios.dll
+E:\Proyecto POO\AppAlcancia\LibAlcancia\bin\Debug\LibServicios.pdb
+E:\Proyecto POO\AppAlcancia\LibAlcancia\obj\Debug\LibAlcancia.csproj.CopyComplete
+C:\Users\JuanMZ\Desktop\AppAlcancia\LibAlcancia\bin\Debug\LibAlcancia.dll
+C:\Users\JuanMZ\Desktop\AppAlcancia\LibAlcancia\bin\Debug\LibAlcancia.pdb
+C:\Users\JuanMZ\Desktop\AppAlcancia\LibAlcancia\bin\Debug\LibServicios.dll
+C:\Users\JuanMZ\Desktop\AppAlcancia\LibAlcancia\bin\Debug\LibServicios.pdb
+C:\Users\JuanMZ\Desktop\AppAlcancia\LibAlcancia\obj\Debug\LibAlcancia.csprojAssemblyReference.cache
+C:\Users\JuanMZ\Desktop\AppAlcancia\LibAlcancia\obj\Debug\LibAlcancia.csproj.CopyComplete
+C:\Users\JuanMZ\Desktop\AppAlcancia\LibAlcancia\obj\Debug\LibAlcancia.dll
+C:\Users\JuanMZ\Desktop\AppAlcancia\LibAlcancia\obj\Debug\LibAlcancia.pdb
+I:\Programas y algoritmos\C#\AppAlcancia\LibAlcancia\bin\Debug\LibAlcancia.dll
+I:\Programas y algoritmos\C#\AppAlcancia\LibAlcancia\bin\Debug\LibAlcancia.pdb
+I:\Programas y algoritmos\C#\AppAlcancia\LibAlcancia\bin\Debug\LibServicios.dll
+I:\Programas y algoritmos\C#\AppAlcancia\LibAlcancia\bin\Debug\LibServicios.pdb
+I:\Programas y algoritmos\C#\AppAlcancia\LibAlcancia\obj\Debug\LibAlcancia.csprojAssemblyReference.cache
+I:\Programas y algoritmos\C#\AppAlcancia\LibAlcancia\obj\Debug\LibAlcancia.csproj.CoreCompileInputs.cache
+I:\Programas y algoritmos\C#\AppAlcancia\LibAlcancia\obj\Debug\LibAlcancia.csproj.CopyComplete
+I:\Programas y algoritmos\C#\AppAlcancia\LibAlcancia\obj\Debug\LibAlcancia.dll
+I:\Programas y algoritmos\C#\AppAlcancia\LibAlcancia\obj\Debug\LibAlcancia.pdb
+C:\Users\JuanMZ\Desktop\extraer\AppAlcancia\LibAlcancia\bin\Debug\LibAlcancia.dll
+C:\Users\JuanMZ\Desktop\extraer\AppAlcancia\LibAlcancia\bin\Debug\LibAlcancia.pdb
+C:\Users\JuanMZ\Desktop\extraer\AppAlcancia\LibAlcancia\bin\Debug\LibServicios.dll
+C:\Users\JuanMZ\Desktop\extraer\AppAlcancia\LibAlcancia\bin\Debug\LibServicios.pdb
+C:\Users\JuanMZ\Desktop\extraer\AppAlcancia\LibAlcancia\obj\Debug\LibAlcancia.csprojAssemblyReference.cache
+C:\Users\JuanMZ\Desktop\extraer\AppAlcancia\LibAlcancia\obj\Debug\LibAlcancia.csproj.CopyComplete
+C:\Users\JuanMZ\Desktop\extraer\AppAlcancia\LibAlcancia\obj\Debug\LibAlcancia.dll
+C:\Users\JuanMZ\Desktop\extraer\AppAlcancia\LibAlcancia\obj\Debug\LibAlcancia.pdb
+D:\drive Uni\codigos\AppAlcancia\LibAlcancia\bin\Debug\LibAlcancia.dll
+D:\drive Uni\codigos\AppAlcancia\LibAlcancia\bin\Debug\LibAlcancia.pdb
+D:\drive Uni\codigos\AppAlcancia\LibAlcancia\bin\Debug\LibServicios.dll
+D:\drive Uni\codigos\AppAlcancia\LibAlcancia\bin\Debug\LibServicios.pdb
+D:\drive Uni\codigos\AppAlcancia\LibAlcancia\obj\Debug\LibAlcancia.csprojAssemblyReference.cache
+D:\drive Uni\codigos\AppAlcancia\LibAlcancia\obj\Debug\LibAlcancia.csproj.CoreCompileInputs.cache
+D:\drive Uni\codigos\AppAlcancia\LibAlcancia\obj\Debug\LibAlcancia.csproj.CopyComplete
+D:\drive Uni\codigos\AppAlcancia\LibAlcancia\obj\Debug\LibAlcancia.dll
+D:\drive Uni\codigos\AppAlcancia\LibAlcancia\obj\Debug\LibAlcancia.pdb

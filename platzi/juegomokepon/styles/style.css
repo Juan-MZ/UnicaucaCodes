@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Silkscreen&display=swap');
+
+body {
+    background-image: url(./resources/fondo.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    height: 100vh;
+    font-family: 'Silkscreen', cursive;
+}
+
+.titulo {
+    color: white;
+    background-color: black;
+    border: 1px solid #B2F9FC;
+    align-self: center;
+    font-style: italic;
+    width: 700px;
+    margin: 10;
+    font-size: 60px;
+    text-align: center;
+}
+
+.subtitulo {
+    color: #B2F9FC;
+    font-size: 32px;
+    margin: 10px;
+    border: 3px solid aqua;
+}
+
+.tarjetas {
+    display: flex;
+    color: aliceblue;
+    margin: 40px;
+}
+
+.tarjeta-mokepon {
+    width: 150px;
+    height: 200px;
+    background: black;
+    padding: 10px;
+    box-sizing: border-box;
+    margin: 10px;
+    border: 1px solid aqua;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.tarjeta-mokepon img {
+    width: 90px;
+    height: 90px;
+    align-self: center;
+}
+
+#boton-mascota {
+    border-radius: 8px;
+    width: 200px;
+    height: 30px;
+    color: #B2F9FC;
+    background-color: #091353;
+    border: 2px solid #B2F9FC;
+    font-family: 'Silkscreen', cursive;
+}
+
+#seleccionar-mascota {
+    color: #D5D5D5;
+    width: auto;
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+#seleccionar-ataque {
+    color: #B2F9FC;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.boton-ataque {
+    background-color: #091353;
+    padding: 10px;   
+    box-sizing: border-box;
+    border-radius: 10px;
+    border-color: transparent;
+    width: 100px;
+    font-family: 'Silkscreen', cursive;
+}
+
+input {
+    display: none;
+}
+
+
+/* cssreference.io */

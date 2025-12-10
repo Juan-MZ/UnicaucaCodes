@@ -1,0 +1,23 @@
+% Grafo guardado el Thu Dec 10 15:01:35 COT 2020
+Vertices
+V A B C 
+V E F G 
+Edges
+E A E 2
+E A F 3
+E A G 4
+E B E 2
+E B F 5
+E B G 6
+E C E 2
+E C F 4
+E C G 3
+E E A 2
+E E B 2
+E E C 2
+E F A 3
+E F B 5
+E F C 4
+E G A 4
+E G B 6
+E G C 3

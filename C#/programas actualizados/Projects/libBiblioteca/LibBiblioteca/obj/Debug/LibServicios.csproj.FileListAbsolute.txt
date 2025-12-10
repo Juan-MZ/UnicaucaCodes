@@ -1,0 +1,17 @@
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\libBiblioteca\LibBiblioteca\bin\Debug\LibServicios.dll
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\libBiblioteca\LibBiblioteca\bin\Debug\LibServicios.pdb
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\libBiblioteca\LibBiblioteca\obj\Debug\LibServicios.dll
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\libBiblioteca\LibBiblioteca\obj\Debug\LibServicios.pdb
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\libBiblioteca\LibBiblioteca\obj\Debug\LibServicios.csprojResolveAssemblyReference.cache
+C:\Users\ingesis\Desktop\Projects\libBiblioteca\LibBiblioteca\bin\Debug\LibServicios.dll
+C:\Users\ingesis\Desktop\Projects\libBiblioteca\LibBiblioteca\bin\Debug\LibServicios.pdb
+C:\Users\ingesis\Desktop\Projects\libBiblioteca\LibBiblioteca\obj\Debug\LibServicios.csprojAssemblyReference.cache
+C:\Users\ingesis\Desktop\Projects\libBiblioteca\LibBiblioteca\obj\Debug\LibServicios.csproj.CoreCompileInputs.cache
+C:\Users\ingesis\Desktop\Projects\libBiblioteca\LibBiblioteca\obj\Debug\LibServicios.dll
+C:\Users\ingesis\Desktop\Projects\libBiblioteca\LibBiblioteca\obj\Debug\LibServicios.pdb
+C:\Users\ingesis\Desktop\programas actualizados\Projects\libBiblioteca\LibBiblioteca\bin\Debug\LibServicios.dll
+C:\Users\ingesis\Desktop\programas actualizados\Projects\libBiblioteca\LibBiblioteca\bin\Debug\LibServicios.pdb
+C:\Users\ingesis\Desktop\programas actualizados\Projects\libBiblioteca\LibBiblioteca\obj\Debug\LibServicios.csprojAssemblyReference.cache
+C:\Users\ingesis\Desktop\programas actualizados\Projects\libBiblioteca\LibBiblioteca\obj\Debug\LibServicios.csproj.CoreCompileInputs.cache
+C:\Users\ingesis\Desktop\programas actualizados\Projects\libBiblioteca\LibBiblioteca\obj\Debug\LibServicios.dll
+C:\Users\ingesis\Desktop\programas actualizados\Projects\libBiblioteca\LibBiblioteca\obj\Debug\LibServicios.pdb

@@ -1,0 +1,51 @@
+import java.util.Scanner;
+/**
+ *
+ * @author JuanMZ
+ */
+public class Matriz {
+
+    public Matriz(int[][] matriz) {
+        this.matriz = matriz;
+    }
+    int[][] matriz;
+    int aux=0;
+    public int[][] llenarMatriz(int i, int j, int filas, int columnas) {
+        Scanner teclado = new Scanner(System.in);
+        if (aux == 0) {
+            if (i < filas) {
+                if (j < columnas) {
+                    matriz[i][j] = teclado.nextInt();
+                    llenarMatriz(i, j + 1, filas, columnas);
+                } else if (j == columnas) {
+                    llenarMatriz(i + 1, 0, filas, columnas);
+                }
+            } else {
+                System.out.println("matriz llenada correctamente");
+                aux = 1;
+            }
+        }
+        return this.matriz;
+    }
+    public void imprimirMatriz(int i, int j, int filas, int columnas) {
+        if (aux == 0) {
+            if (i < filas) {
+                if (j < columnas) {
+                    System.out.println("["+i+"]["+ j+"]="+matriz[i][j]);
+                    imprimirMatriz(i, j + 1, filas, columnas);
+                }
+                if (j == columnas) {
+                    imprimirMatriz(i + 1, 0, filas, columnas);
+                }
+            } else {
+                aux = 1;
+            }
+        }
+    }
+    public int[][] getMatriz() {
+        return matriz;
+    }
+    public void setMatriz(int[][] matriz) {
+        this.matriz = matriz;
+    }
+}

@@ -1,0 +1,32 @@
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\libBiblioteca\LibBiblioteca\bin\Debug\LibServicios.dll
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\libBiblioteca\LibBiblioteca\bin\Debug\LibServicios.pdb
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\libBiblioteca\LibBiblioteca\obj\Debug\LibServicios.dll
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\libBiblioteca\LibBiblioteca\obj\Debug\LibServicios.pdb
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\libBiblioteca\LibBiblioteca\obj\Debug\LibServicios.csprojResolveAssemblyReference.cache
+E:\Proyecto POO\AppAlcancia\LibBiblioteca\bin\Debug\LibServicios.dll
+E:\Proyecto POO\AppAlcancia\LibBiblioteca\bin\Debug\LibServicios.pdb
+E:\Proyecto POO\AppAlcancia\LibBiblioteca\obj\Debug\LibServicios.csprojAssemblyReference.cache
+E:\Proyecto POO\AppAlcancia\LibBiblioteca\obj\Debug\LibServicios.dll
+E:\Proyecto POO\AppAlcancia\LibBiblioteca\obj\Debug\LibServicios.pdb
+C:\Users\JuanMZ\Desktop\AppAlcancia\LibBiblioteca\bin\Debug\LibServicios.dll
+C:\Users\JuanMZ\Desktop\AppAlcancia\LibBiblioteca\bin\Debug\LibServicios.pdb
+C:\Users\JuanMZ\Desktop\AppAlcancia\LibBiblioteca\obj\Debug\LibServicios.csprojAssemblyReference.cache
+C:\Users\JuanMZ\Desktop\AppAlcancia\LibBiblioteca\obj\Debug\LibServicios.dll
+C:\Users\JuanMZ\Desktop\AppAlcancia\LibBiblioteca\obj\Debug\LibServicios.pdb
+I:\Programas y algoritmos\C#\AppAlcancia\LibBiblioteca\bin\Debug\LibServicios.dll
+I:\Programas y algoritmos\C#\AppAlcancia\LibBiblioteca\bin\Debug\LibServicios.pdb
+I:\Programas y algoritmos\C#\AppAlcancia\LibBiblioteca\obj\Debug\LibServicios.csprojAssemblyReference.cache
+I:\Programas y algoritmos\C#\AppAlcancia\LibBiblioteca\obj\Debug\LibServicios.csproj.CoreCompileInputs.cache
+I:\Programas y algoritmos\C#\AppAlcancia\LibBiblioteca\obj\Debug\LibServicios.dll
+I:\Programas y algoritmos\C#\AppAlcancia\LibBiblioteca\obj\Debug\LibServicios.pdb
+C:\Users\JuanMZ\Desktop\extraer\AppAlcancia\LibBiblioteca\bin\Debug\LibServicios.dll
+C:\Users\JuanMZ\Desktop\extraer\AppAlcancia\LibBiblioteca\bin\Debug\LibServicios.pdb
+C:\Users\JuanMZ\Desktop\extraer\AppAlcancia\LibBiblioteca\obj\Debug\LibServicios.csprojAssemblyReference.cache
+C:\Users\JuanMZ\Desktop\extraer\AppAlcancia\LibBiblioteca\obj\Debug\LibServicios.dll
+C:\Users\JuanMZ\Desktop\extraer\AppAlcancia\LibBiblioteca\obj\Debug\LibServicios.pdb
+D:\drive Uni\codigos\AppAlcancia\LibBiblioteca\bin\Debug\LibServicios.dll
+D:\drive Uni\codigos\AppAlcancia\LibBiblioteca\bin\Debug\LibServicios.pdb
+D:\drive Uni\codigos\AppAlcancia\LibBiblioteca\obj\Debug\LibServicios.csprojAssemblyReference.cache
+D:\drive Uni\codigos\AppAlcancia\LibBiblioteca\obj\Debug\LibServicios.csproj.CoreCompileInputs.cache
+D:\drive Uni\codigos\AppAlcancia\LibBiblioteca\obj\Debug\LibServicios.dll
+D:\drive Uni\codigos\AppAlcancia\LibBiblioteca\obj\Debug\LibServicios.pdb

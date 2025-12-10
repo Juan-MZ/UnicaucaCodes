@@ -1,0 +1,4 @@
+Linea 1: Lo que sea
+aja
+Fin de Archivo...
+Linea Anexada justo depués del Final de Archivo

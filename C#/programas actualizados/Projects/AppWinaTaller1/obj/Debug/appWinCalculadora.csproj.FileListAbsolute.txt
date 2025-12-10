@@ -1,0 +1,31 @@
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppWinaTaller1\obj\Debug\appWinCalculadora.csprojResolveAssemblyReference.cache
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppWinaTaller1\obj\Debug\AppWinaTaller1.FrmMultiplicacion.resources
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppWinaTaller1\obj\Debug\AppWinaTaller1.FrmResta.resources
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppWinaTaller1\obj\Debug\AppWinaTaller1.Properties.Resources.resources
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppWinaTaller1\obj\Debug\appWinCalculadora.csproj.GenerateResource.Cache
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppWinaTaller1\obj\Debug\AppWinaTaller1.exe
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppWinaTaller1\obj\Debug\AppWinaTaller1.pdb
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppWinaTaller1\bin\Debug\AppWinaTaller1.exe.config
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppWinaTaller1\bin\Debug\AppWinaTaller1.exe
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppWinaTaller1\bin\Debug\AppWinaTaller1.pdb
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppWinaTaller1\bin\Debug\LibServicios.dll
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppWinaTaller1\bin\Debug\LibServicios.pdb
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppWinaTaller1\obj\Debug\AppWinCalculadora.Presentacion.Formulario.FrmSuma.resources
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppWinaTaller1\obj\Debug\AppWinCalculadora.Presentacion.Formulario.MDICalculadora.resources
+C:\Users\ingesis\Desktop\Projects\AppWinaTaller1\bin\Debug\AppWinaTaller1.exe.config
+C:\Users\ingesis\Desktop\Projects\AppWinaTaller1\bin\Debug\AppWinaTaller1.exe
+C:\Users\ingesis\Desktop\Projects\AppWinaTaller1\bin\Debug\AppWinaTaller1.pdb
+C:\Users\ingesis\Desktop\Projects\AppWinaTaller1\bin\Debug\LibServicios.dll
+C:\Users\ingesis\Desktop\Projects\AppWinaTaller1\bin\Debug\LibServicios.pdb
+C:\Users\ingesis\Desktop\Projects\AppWinaTaller1\obj\Debug\appWinCalculadora.csprojAssemblyReference.cache
+C:\Users\ingesis\Desktop\Projects\AppWinaTaller1\obj\Debug\AppWinCalculadora.Presentacion.Formulario.FrmSuma.resources
+C:\Users\ingesis\Desktop\Projects\AppWinaTaller1\obj\Debug\AppWinCalculadora.Presentacion.Formulario.MDICalculadora.resources
+C:\Users\ingesis\Desktop\Projects\AppWinaTaller1\obj\Debug\AppWinaTaller1.Properties.Resources.resources
+C:\Users\ingesis\Desktop\Projects\AppWinaTaller1\obj\Debug\appWinCalculadora.csproj.GenerateResource.cache
+C:\Users\ingesis\Desktop\Projects\AppWinaTaller1\obj\Debug\appWinCalculadora.csproj.CoreCompileInputs.cache
+C:\Users\ingesis\Desktop\Projects\AppWinaTaller1\obj\Debug\appWinCalculadora.csproj.CopyComplete
+C:\Users\ingesis\Desktop\Projects\AppWinaTaller1\obj\Debug\AppWinaTaller1.exe
+C:\Users\ingesis\Desktop\Projects\AppWinaTaller1\obj\Debug\AppWinaTaller1.pdb
+C:\Users\ingesis\Desktop\Projects\AppWinaTaller1\obj\Debug\AppWinCalculadora.Presentacion.Formulario.FrmResta.resources
+C:\Users\ingesis\Desktop\Projects\AppWinaTaller1\obj\Debug\AppWinCalculadora.Presentacion.Formulario.FrmMultiplicacion.resources
+C:\Users\ingesis\Desktop\Projects\AppWinaTaller1\obj\Debug\AppWinCalculadora.Presentacion.Formulario.FrmDivision.resources

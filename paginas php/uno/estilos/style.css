@@ -1,0 +1,35 @@
+html {
+  background-color: black;
+  image-rendering: optimizeQuality;
+  border-color: black;
+}
+img {
+  display: block;
+  margin: auto;
+  border-color: turquoise;
+}
+p {
+  font-size: 150%;
+  color: whitesmoke;
+}
+h1 {
+  color: rgb(30, 30, 204);
+}
+h2 {
+  text-align: center;
+  color: aqua;
+}
+div {
+  border: 1px solid blue;
+}
+footer {
+  text-align: center;
+}
+ul li {
+  font-size: 150%;
+  text-align: center;
+  color: whitesmoke;
+}
+#uno {
+  text-align: center;
+}

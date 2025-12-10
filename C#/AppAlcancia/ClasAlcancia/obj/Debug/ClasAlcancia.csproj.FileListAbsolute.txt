@@ -1,0 +1,2 @@
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppAlcancia\ClasAlcancia\bin\Debug\ClasAlcancia.exe.config
+C:\Users\Andea C\Documents\Visual Studio 2015\Projects\AppAlcancia\ClasAlcancia\bin\Debug\AppAlcancia.exe.config
